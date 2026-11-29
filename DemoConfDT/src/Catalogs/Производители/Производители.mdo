@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="fcbeb495-8b84-4f65-9dec-779809b18ca0">
+  <producedTypes>
+    <objectType typeId="2dcdbb9f-ffb3-4f8b-a119-a9d417fc018e" valueTypeId="752dfa14-b349-43c2-b81e-702440bc079d"/>
+    <refType typeId="b7cd95ed-5b11-4bcc-abd2-8122f04b2a70" valueTypeId="ac1b59a9-49ed-4771-b819-e7f5d7de7697"/>
+    <selectionType typeId="fab8f711-72f5-4c44-a50f-fc6323363b40" valueTypeId="ae580cc0-dbc3-48a5-a961-814df07bf914"/>
+    <listType typeId="d1c663f9-e008-4d44-a654-d301a2bd6a0b" valueTypeId="d282c634-d254-4b60-8fef-48870ae83744"/>
+    <managerType typeId="89582a04-6272-40d2-b7c5-f83fc3dc384c" valueTypeId="f30d85ac-6e66-4bed-bf51-17c1aa4b33f6"/>
+  </producedTypes>
+  <name>Производители</name>
+  <synonym>
+    <key>ru</key>
+    <value>Производители</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Производители.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.Производители.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>
